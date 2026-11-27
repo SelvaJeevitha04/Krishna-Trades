@@ -153,15 +153,7 @@ KrishnaTrades/
 
 ## 📱 Usage
 
-### Demo Accounts
 
-**Admin Account:**
-- Email: admin@example.com
-- Password: admin123
-
-**User Account:**
-- Email: user@example.com
-- Password: user123
 
 ### Navigation
 
